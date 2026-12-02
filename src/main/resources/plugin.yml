@@ -4,7 +4,7 @@ authors:
    - sillycorn
    - oTuin
 main: core.AntiFarmPlugin
-api-version: 1.20 #1.20.5
+api-version: '26.1.2'
 description: Multipurpose AFK farm blocker Reloaded.
 commands:
    antifarmreloaded:

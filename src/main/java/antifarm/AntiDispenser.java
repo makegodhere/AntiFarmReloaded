@@ -31,7 +31,7 @@ public class AntiDispenser implements Listener {
 
     public void reloadConf() {
         this.enabled = config.getBoolean("anti-dispenser.enable", false);
-        this.preventShearing = config.getBoolean("anti-dispenser.prevent-shearing", true);
+        this.preventShearing = config.getBoolean("anti-dispenser.prevent-dispenser-shearing", true);
         this.disabledWorlds = new HashSet<>(config.getStringList("settings.disabled-worlds"));
         this.blockedItems = EnumSet.noneOf(Material.class);
         for (String item : config.getStringList("anti-dispenser.blocked-item-list")) {
